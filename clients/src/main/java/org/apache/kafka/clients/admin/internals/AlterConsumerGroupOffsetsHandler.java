@@ -179,6 +179,11 @@ public class AlterConsumerGroupOffsetsHandler implements AdminApiHandler<Coordin
             case REBALANCE_IN_PROGRESS:
             case INVALID_COMMIT_OFFSET_SIZE:
             case GROUP_AUTHORIZATION_FAILED:
+<<<<<<< HEAD
+=======
+            // Member level errors.
+            case UNKNOWN_MEMBER_ID:
+>>>>>>> 551a486629 (Address reviews)
                 log.debug("OffsetCommit request for group id {} failed due to error {}.",
                     groupId.idValue, error);
                 partitionResults.put(topicPartition, error);
